@@ -28,7 +28,8 @@ Se você pretende verificar um repositório armazenado remotamente, use:
 
 # Comandos no Git
 > Após a instalação e configuração do Git, é necessário compreender comandos que possibilitam operar com ele como; criar
-repositório, gravar alterações, ver histórico de alterações e outras funcionalidades
+repositório, gravar alterações, ver histórico de alterações e outras funcionalidades.
+
 	- Criação de um repositório
 		git init
 		esse comando cria um repositório. Deve-se ir no local onde se quer inicializar o repositório e no terminal
