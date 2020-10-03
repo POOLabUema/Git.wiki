@@ -26,11 +26,11 @@ Se você pretende verificar um repositório armazenado remotamente, use:
 
 > Se você tem uma conta na Hostinger, você pode facilmente clonar e gerenciar repositórios via Painel de Controle > GIT. Por exemplo, se você quer clonar um repositório GIT, basta digitar seu endereço, escolher um ramo e instalar o caminho, e clicar no botão criar.
 
-# Comandos no Git
+## Comandos no Git
 > Após a instalação e configuração do Git, é necessário compreender comandos que possibilitam operar com ele como; criar
 repositório, gravar alterações, ver histórico de alterações e outras funcionalidades.
 
-	- Criação de um repositório:
+### - Criação de um repositório:
 		
                 git init
 		
@@ -39,7 +39,7 @@ repositório, gravar alterações, ver histórico de alterações e outras funci
 		essa subpasta chama-se .git, esse ponto significa que é um arquivo oculto. Para verificar se ela foi criada, 
 		no terminal deve-se dar o comando "ls -a". É dentro dessa pasta(.git) que ficará o conteúdo do projeto.
 
-	- Alterações no repositório:
+### - Alterações no repositório:
 
 		Para adicionar arquivos ao repositório são usados os comandos; git add nome_do_arq e git commit -m""
 		O git add adiciona arquivos que serão utilizados num futuro commit e a instrução git commit -m"" gravas
