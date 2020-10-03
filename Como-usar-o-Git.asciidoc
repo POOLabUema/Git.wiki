@@ -57,7 +57,7 @@ repositório, gravar alterações, ver histórico de alterações e outras funci
 		git rm nome_do_arq
 			esse comando remove arquivos do diretório.
 
-- Histórico:
+### - Histórico:
 
 
 Para verificar o histórico dos commits efetuados em determinado repositório, existe o comando:
@@ -68,7 +68,7 @@ Esse comando mostra os commits efetuados de cima para baixo sendo o superior o m
 
 A diretiva --stat mostra um conjunto de estatísticas úteis de cada commit, como por exemplo a quantidade de arquivos modificados e a quantidade de linhas modificadas.
 
-- Desfazendo:
+### - Desfazendo:
           
 Quando se é necessário desfazer alguma modificação que gerou um erro no projeto. Para poder refazer o último commit efetuado, é utilizada a diretiva --amend do comando git commit como no exemplo a seguir:
                                                   
@@ -78,7 +78,7 @@ Esse comando irá abrir o mesmo editor de mensagens de commit usado pelo sistema
 
 Caso o gerente do arquivo tenha esquecido de efetuar alguma modificação antes de realizar o commit, ele pode realizar a modificação do arquivo, entrar com o comando do gitadd recebendo como parâmetro o arquivo modificado e, refazer o commit com a diretiva --amend.
 
-- Repositórios Remotos:
+### - Repositórios Remotos:
  
 Um repositório remoto do Git normalmente é hospedado da internet para que fique de fácil acesso para várias pessoas envolvidas em um projeto.
 
